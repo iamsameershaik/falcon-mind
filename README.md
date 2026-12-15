@@ -1,148 +1,203 @@
 # Falcon Mind
 
-**Premium websites. Better enquiry journeys. Intelligent automation where it matters.**
+**Your Strategic Business Partner.**
 
-Falcon Mind is an independent web design and AI solutions business helping coaches, consultants and service-based businesses build a stronger online presence and turn visitor interest into meaningful enquiries.
+Strategic thinking. Considered design. Engineering precision.
 
-We combine purposeful design, clear messaging and practical technology to create digital experiences that look exceptional and work for the businesses behind them.
+Falcon Mind is a founder-led, independent Strategic Business Partner based in Cardiff, United Kingdom, working with businesses internationally.
 
-**[Explore Falcon Mind](https://falconmind.solutions)**
+We bring together strategic design, software engineering and applied artificial intelligence to strengthen digital presence, improve discoverability, streamline operations and support customer acquisition.
+
+[Explore Falcon Mind](https://falconmind.solutions) · [LinkedIn](https://www.linkedin.com/company/falcon-mind-solutions/) · [Crunchbase](https://www.crunchbase.com/organization/falcon-mind)
 
 ---
 
-## What We Build
+## Our Capabilities
 
-### 01. Business Landing Pages
+### 01 — Digital Presence
 
-Focused, professionally designed landing pages built around one clear objective: communicating an offer and encouraging the right visitors to take action.
+Digital experiences built around your business, expertise and commercial objectives.
 
-- Premium, mobile-responsive design
-- Clear messaging and visual hierarchy
-- Strong calls to action
-- Contact and enquiry pathways
-- Performance-conscious implementation
+- Bespoke professional websites
+- Strategic website redesigns
+- Responsive interface design
+- Brand-aligned digital experiences
+- Performance-conscious web engineering
+- Conversion-focused page architecture
 
-### 02. Signature Business Websites
+### 02 — Digital Visibility
 
-Distinctive, conversion-focused websites for professionals and businesses ready to establish a more credible digital presence.
+Helping businesses become more discoverable across established and emerging digital ecosystems.
 
-- Bespoke visual direction
-- Structured service and offer presentation
-- Credibility and trust-building sections
-- Responsive layouts and intuitive navigation
-- Integrated enquiry or booking journeys
-- Deployment and project handover
+- Technical Search Engine Optimisation (SEO)
+- Generative Engine Optimisation (GEO)
+- Answer Engine Optimisation (AEO)
+- AI Visibility
+- Structured business information
+- AI Agent Readiness
+- Supported agent interoperability
 
-### 03. AI-Assisted Enquiry & Booking Systems
+### 03 — AI & Automation
 
-Optional, separately scoped integrations for businesses seeking to streamline their enquiry management.
+Practical artificial intelligence and software engineering aligned with genuine operational requirements.
 
-Potential capabilities include:
+- Applied AI engineering
+- Intelligent business workflows
+- Conversational AI systems
+- Retrieval-augmented generation (RAG)
+- Business process automation
+- API and platform integrations
+- Human-in-the-loop workflows
 
-- Website and supported messaging-channel chatbots
-- AI-assisted FAQ responses
+### 04 — Customer Acquisition
+
+Reducing friction between discovering a business and becoming a prospective customer.
+
+- Intelligent enquiry systems
 - Lead capture and qualification
-- Appointment scheduling integrations
-- CRM and workflow automation
-- Human escalation and handover
+- Appointment and booking integrations
+- Customer journey optimisation
+- CRM and workflow integrations
+- Conversion-focused digital experiences
 
-Integrations depend on client requirements, platform capabilities and agreed project scope.
-
----
-
-## Who We Work With
-
-Falcon Mind primarily serves:
-
-- **Coaches and consultants** building authority and attracting qualified enquiries
-- **Independent professionals** looking for a premium online presence
-- **Service businesses** improving their customer acquisition and booking journeys
-- **Founder-led businesses** seeking practical digital solutions without unnecessary complexity
+All capabilities are individually scoped according to business requirements, technical feasibility and agreed objectives.
 
 ---
 
-## Selected Work
+## How We Work Together
+
+### Falcon Build
+
+Individually scoped project engagements for businesses seeking a defined digital or technical solution.
+
+From strategic website development to intelligent automation, each project is structured around the requirements of the business.
+
+### Falcon Partnership
+
+Ongoing strategic collaboration for businesses seeking continued support across their digital presence, visibility, technology and customer acquisition.
+
+Both engagement models are tailored to the business. Scope, deliverables and commercial terms are agreed individually.
+
+---
+
+## Selected Work & Engineering
 
 ### Falcon Mind
 
-**Business website and digital presence**
+**Founder-owned business implementation**
 
-Our own live website, showcasing the visual direction, service positioning and enquiry experience behind the business.
+Our own digital presence serves as an environment for applying our design principles, engineering practices and strategic approach.
 
-[Visit Website](https://falconmind.solutions)
+[Visit Falcon Mind](https://falconmind.solutions)
 
 ### Elliot Kane
 
-**Premium advisory website concept**
+**Executive coaching website concept**
 
-A self-initiated demonstration exploring distinctive visual design, authority-led storytelling, service positioning and conversion-focused page architecture.
+An original, self-initiated website concept exploring authority-led storytelling, considered visual design, service positioning and conversion-focused architecture.
 
-*Portfolio demonstration, not a paid client engagement.*
+*Portfolio demonstration for a fictional brand, not a commissioned client engagement.*
+
+### The Falcon Standard
+
+**AI Visibility & Agent Readiness**
+
+A founder-owned engineering initiative exploring machine-readable business information, AI discoverability, supported agent interoperability and emerging digital infrastructure.
+
+The initiative is developed through controlled implementation, technical validation and progressive capability development.
 
 ### RoleFit IQ
 
-**AI-powered job-fit analysis application**
+**Evidence-first career intelligence**
 
-An independent engineering project demonstrating structured AI analysis, grounded question answering and persistent application workflows.
+An independent AI engineering project combining retrieval-augmented generation, grounded citations, structured analysis and explainable AI.
 
-[View Project](https://github.com/iamsameershaik/rolefit-iq)
+[View Repository](https://github.com/iamsameershaik/rolefit-iq)
 
 ### SurveyAI
 
 **AI-assisted property inspection and reporting**
 
-An independent product engineering project combining property-image analysis with structured, report-oriented outputs.
+An independent product engineering project combining multimodal property-image analysis with structured, report-oriented outputs.
 
-[View Project](https://github.com/iamsameershaik/surveyai-taurgo)
-
-*Portfolio concepts and independent product projects are distinguished from commissioned client work.*
+[View Repository](https://github.com/iamsameershaik/surveyai-taurgo)
 
 ---
 
-## How We Approach Projects
+## Who We Work With
 
-**Discover → Structure → Design → Build → Integrate → Launch**
+Falcon Mind primarily works with:
 
-We start with the business objective, the intended audience and the action the website needs to support.
+- Coaches and consultants
+- Advisers and independent experts
+- Professional service businesses
+- Founder-led businesses
 
-From there, we develop a clear content structure, create the visual experience and implement the agreed functionality.
-
-Our priorities are straightforward:
-
-- Design that reinforces credibility
-- Messaging that makes the offer understandable
-- User journeys that reduce unnecessary friction
-- Technology selected for genuine business needs
-- Reliable implementation and clear ownership at handover
+Based in Cardiff. Working internationally.
 
 ---
 
-## Technology
+## Engineering Capabilities
 
-Our wider web and AI engineering toolkit includes:
+Our wider engineering toolkit includes:
 
-**Web Development:** Next.js, React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS
+| Domain | Technologies |
+| --- | --- |
+| Frontend | React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS |
+| Backend | Python, Flask, PostgreSQL, Supabase, REST APIs |
+| Applied AI | OpenAI API, Anthropic Claude API, AWS Bedrock |
+| Retrieval & Data | RAG, pgvector, SQL, structured outputs |
+| Automation | n8n, Make, Voiceflow, Vapi |
+| Infrastructure | Cloudflare, Netlify, Vercel |
+| Engineering Workflow | Git, GitHub, GitHub Actions |
 
-**Backend & Infrastructure:** Supabase, PostgreSQL, Netlify, Vercel, REST APIs
+Technology is selected according to the requirements of each engagement rather than imposed as a predetermined stack.
 
-**AI & Automation:** OpenAI API, Anthropic Claude API, Voiceflow, Vapi, Make, n8n
+---
 
-The implementation stack is selected according to the requirements of each engagement.
+## Our Principles
+
+- Understand the business before selecting the technology.
+- Design around the intended audience and commercial objective.
+- Engineer for reliability, maintainability and usability.
+- Apply artificial intelligence where it creates meaningful value.
+- Treat privacy, security and human oversight as engineering considerations.
+- Distinguish demonstrated capabilities from commercial outcomes.
+
+---
+
+## About the Founder
+
+Falcon Mind was founded by **Sameer Shaik**, an AI Solutions Engineer with a Master of Science in Data Science and Analytics from Cardiff University.
+
+His work combines applied artificial intelligence, full-stack engineering, intelligent automation and strategic digital development.
+
+[GitHub](https://github.com/iamsameershaik) · [LinkedIn](https://www.linkedin.com/in/iamsameershaik/)
 
 ---
 
 ## About This Repository
 
-This repository provides a public overview of Falcon Mind's positioning, services and selected work.
+This repository serves as the public business and engineering overview of Falcon Mind.
 
-It is not the source-code repository for the live Falcon Mind website, nor does it imply that every described integration has been deployed for a client.
+It is not the source-code repository for the live Falcon Mind website.
+
+Portfolio concepts, independent engineering projects, founder-owned implementations and commissioned client engagements are distinguished from one another. Described capabilities do not imply that every integration has been deployed for a client.
 
 ---
 
-## Build Something Worth Visiting
+## Connect With Falcon Mind
 
-A business website should do more than exist. It should communicate clearly, earn trust and make the next step straightforward.
+**Website:** https://falconmind.solutions
 
-**[Explore Our Services](https://falconmind.solutions)**
+**Business enquiries:** hello@falconmind.solutions
 
-*Falcon Mind | Premium Digital Experiences & Practical AI Solutions*
+**LinkedIn:** [Falcon Mind](https://www.linkedin.com/company/falcon-mind-solutions/)
+
+**Crunchbase:** [Falcon Mind](https://www.crunchbase.com/organization/falcon-mind)
+
+---
+
+**Your ambition. Our next project.**
+
+*Falcon Mind — Your Strategic Business Partner.*
