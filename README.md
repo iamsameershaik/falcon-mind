@@ -1,5 +1,3 @@
-![Falcon Mind | Premium Websites for Growing Businesses](assets/Falcon%20Mind%20Header.png)
-
 # Falcon Mind
 
 **Premium websites. Better enquiry journeys. Intelligent automation where it matters.**
